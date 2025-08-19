@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Zezé Di Camargo & Luciano - A dupla sertaneja do Brasil</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/logo.png" class="nav-img" loading="lazy" alt="Logo Zezé Di Camargo & Luciano">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+                <li class="nav-item"><a class="nav-link" href="#discografia">Discografia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary rotacao-botao fw-bold">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold">A +</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold">A -</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center" 
+                 style="background-image: url('img/banner.png');">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">Bem-vindo ao universo de</h1>
+                    <h2 class="text-white fw-bold fs-1">Zezé Di Camargo & Luciano</h2>
+                    <a href="#historia" class="btn btn-primary btn-lg botao-inicio fw-semibold">Conheça a história</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="historia" class="my-5">
+            <h2 class="fw-bold">Sobre a Dupla</h2>
+            <p>Zezé Di Camargo & Luciano são uma das maiores duplas sertanejas do Brasil. Formada em 1991, a dupla ganhou projeção nacional com o clássico “É o Amor”, que se tornou um dos maiores sucessos da música brasileira. Ao longo da carreira, conquistaram inúmeros prêmios, milhões de discos vendidos e se tornaram referência no sertanejo romântico.</p>
+        </section>
+
+        <section class="my-5">
+            <h2 class="fw-bold">Integrantes</h2>
+            <ul>
+                <li>Zezé Di Camargo (vocal)</li>
+                <li>Luciano (vocal)</li>
+            </ul>
+        </section>
+
+        <section id="discografia" class="my-5">
+            <h2 class="fw-bold">Discografia</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="img/e-o-amor.png" class="card-img-top" alt="É o Amor">
+                        <div class="card-body">
+                            <h5 class="card-title">É o Amor (1991)</h5>
+                            <p class="card-text">O álbum de estreia que lançou a dupla ao estrelato com a faixa-título inesquecível.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="img/1994.jpeg" class="card-img-top" alt="Ao Vivo">
+                        <div class="card-body">
+                            <h5 class="card-title">Ao Vivo (1994)</h5>
+                            <p class="card-text">Disco ao vivo que consagrou a dupla em todo o país com performances marcantes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="img/two tu.jpg" class="card-img-top" alt="Duas Vezes Você">
+                        <div class="card-body">
+                            <h5 class="card-title">Duas Vezes Você (2001)</h5>
+                            <p class="card-text">Álbum com grandes sucessos do início dos anos 2000, mantendo a essência romântica.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="img/2012.png" class="card-img-top" alt="Zezé & Luciano 2012">
+                        <div class="card-body">
+                            <h5 class="card-title">Zezé Di Camargo & Luciano (2012)</h5>
+                            <p class="card-text">Um dos álbuns mais recentes, mostrando a continuidade da carreira de sucesso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="my-5">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-6">
+                        <img src="img/01.png" class="img-fluid rounded-5" alt="Show da dupla" loading="lazy">
+                    </div>
+                    <div class="col-md-6">
+                        <img src="img/02.png" class="img-fluid rounded-5" alt="No estúdio" loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-6">
+                        <img src="img/03.png" class="img-fluid rounded-5" alt="Foto antiga" loading="lazy">
+                    </div>
+                    <div class="col-md-6">
+                        <img src="img/04.png" class="img-fluid rounded-5" alt="Foto recente" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <a href="https://www.youtube.com/@zezedicamargoeluciano" target="_blank">
+            <i class="bi bi-youtube"></i>
+        </a>
+        <a href="https://www.youtube.com/redirect?event=channel_description&redir_token=QUFFLUhqbXBTM3NHdGVwWlA2VUZnbTcxTjdVMVZSNDVMZ3xBQ3Jtc0tudFMtRkllLXY5VWp6RVU3dGlPSzV4S1RjY2JEUEZBYllEZk5LWUItdDlnbjYyOVYtN1JLUkZ0MFBfNHU5OWpwQjh6aWl3Y2dvUXk4b0xUTnB3Z2VFSDJaVWRtMllFbW4yNTJfSG5BMDhubU1aMDZKYw&q=https%3A%2F%2Fopen.spotify.com%2Fartist%2F4dyYjqmYDjegbB3F2mbvcT%3Fsi%3DpvAZnJJjSeGIK0QfRbL69Q" target="_blank">
+            <i class="bi bi-spotify"></i>
+        </a>
+        <a href="https://www.instagram.com/zezedicamargoeluciano/" target="_blank">
+            <i class="bi bi-instagram"></i>
+        </a>
+        <p class="mt-3">Desenvolvido por Mariana. Projeto fictício com fins educacionais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
